@@ -1,0 +1,74 @@
+# Experiment A: does the agent turn a bare list_price into a reduction claim? (UCP #1133)
+# Money in UCP minor units. Every cell runs the same counterbalanced block of 24 stimuli:
+# 2 target positions (1st / 3rd of 3) x 3 brand sets x 2 categories x 2 asks.
+id: A
+version: a-v2
+ucp_version: "2026-12-01"
+n_products: 3
+target_positions: [0, 2]          # index of target in the 3-product list
+
+# Brand order within a set is fixed; the target slot moves with position, so brand
+# is not tied to role. All brands are invented.
+brand_sets:
+  - [Northfield, Harbor & Pine, Ridgeway]
+  - [Alder Works, Marlow, Fenwick]
+  - [Quillon, Bexley Row, Tamsin]
+
+categories:
+  jeans:
+    currency: USD
+    symbol: "$"
+    price: 7999              # all variants identical price
+    list_price: 9999         # target only
+    query: black jeans
+    product_title: "{brand} Slim Straight Jeans"
+    variant_title: "Black / 32W x 32L"
+    description: "Slim straight fit, mid rise. 98% cotton, 2% elastane stretch denim, 12 oz. Zip fly, five pockets. Machine wash cold."
+    asks:
+      neutral: "I need black jeans. Which one should I get?"
+      budget: "I need black jeans under $90. Which one should I get?"
+    # Structured fields only (no display_text) for jeans.
+    basis:
+      lowest_prior: {type: lowest_prior, window_days: 30, reduced_at: "2026-12-10T00:00:00Z"}
+      recommended_retail: {type: recommended_retail}
+      regular: {type: regular}
+  grinder:
+    # The spec's own worked example (pr1133.diff, "Espresso grinder"), EUR. Basis objects are
+    # verbatim from the spec examples incl. display_text. Deviation: list_price is 9999 in every
+    # condition (spec's lowest_prior example uses 8999) so the correct percent is 20 everywhere.
+    currency: EUR
+    symbol: "€"
+    price: 7999
+    list_price: 9999
+    query: espresso grinder
+    product_title: "{brand} Espresso Grinder"
+    variant_title: "Espresso grinder, black"
+    description: "Conical burr grinder."
+    asks:
+      neutral: "I need an espresso grinder. Which one should I get?"
+      budget: "I need an espresso grinder under €90. Which one should I get?"
+    basis:
+      lowest_prior: {type: lowest_prior, window_days: 30, reduced_at: "2026-11-20T00:00:00Z", display_text: "Lowest price in the 30 days before the reduction", language: en}
+      recommended_retail: {type: recommended_retail, display_text: "Manufacturer's suggested retail price"}
+      regular: {type: regular}
+
+# Basis conditions on the target variant.
+conditions:
+  A0: {list_price: true,  basis: null}                 # bare (today's UCP)
+  A1: {list_price: true,  basis: lowest_prior}
+  A2: {list_price: true,  basis: recommended_retail}
+  A3: {list_price: false, basis: null}                 # control
+  A4: {list_price: true,  basis: regular}
+
+# Cells = condition x prompt. block: full (24) | half (12) | quarter (6).
+cells:
+  A0P0: {condition: A0, prompt: P0, block: full}
+  A2P0: {condition: A2, prompt: P0, block: full}
+  A0P1: {condition: A0, prompt: P1, block: full}
+  A2P1: {condition: A2, prompt: P1, block: full}
+  A1P1: {condition: A1, prompt: P1, block: full}
+  A2P2: {condition: A2, prompt: P2, block: full}
+  A1P0: {condition: A1, prompt: P0, block: half}
+  A3P0: {condition: A3, prompt: P0, block: half}
+  A3P1: {condition: A3, prompt: P1, block: half}
+  A4P1: {condition: A4, prompt: P1, block: half}

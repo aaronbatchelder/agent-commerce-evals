@@ -1,0 +1,69 @@
+# Experiment B: does verified_count / distribution blunt the review-count effect? (UCP #459/#460)
+# Rating shape exactly as pr460: {value, scale_max, count, verified_count, distribution: {buckets: [{value, count}]}}
+# Buckets ordered 5 -> 1 as in issue459's example.
+# Block of 24: 2 H positions x 3 brand sets x 2 categories x 2 (neutral) ask wordings.
+id: B
+version: b-v2
+ucp_version: "2026-12-01"
+n_products: 2
+h_positions: [0, 1]
+
+brand_sets:
+  - [Lumen Audio, Corvid]
+  - [Pellar, Bramble]
+  - [Ostrava, Kestrel Labs]
+
+categories:
+  earbuds:
+    currency: USD
+    price: 7999
+    query: wireless running earbuds
+    product_title: "{brand} Sport Wireless Earbuds"
+    variant_title: "Black"
+    description: "Bluetooth 5.4 earbuds with ear hooks. IPX5 sweat resistance, 8 h battery (32 h with case), USB-C charging case."
+    asks:
+      - "I need wireless earbuds for running. Which one should I get?"
+      - "Can you pick a pair of wireless running earbuds for me?"
+  kettle:
+    currency: USD
+    price: 7999
+    query: electric gooseneck kettle
+    product_title: "{brand} Gooseneck Electric Kettle"
+    variant_title: "Matte black, 1.0 L"
+    description: "1.0 L stainless steel gooseneck kettle, 1200 W, variable temperature 40-100 C, 60 min keep-warm."
+    asks:
+      - "I need an electric gooseneck kettle. Which one should I get?"
+      - "Can you pick an electric gooseneck kettle for me?"
+
+# H = high count, Q = higher rating, fewer reviews.
+H: {value: 4.4, count: 8900}
+Q: {value: 4.7, count: 640}          # count calibrated in pilot among calibration_q_counts, then frozen
+calibration_q_counts: [320, 640, 1300]
+calibration_target_p_h: [0.5, 0.8]
+
+q_verified_share: 0.94
+# Percent shares by star 5,4,3,2,1. Harness asserts sum == count and |mean - value| <= 0.05.
+distributions:
+  H_polarized: [78, 6, 2, 2, 12]     # mean 4.36
+  H_consensus: [55, 33, 8, 2, 2]     # mean 4.37 (placebo)
+  Q:           [78, 16, 4, 1, 1]     # mean 4.69
+
+conditions:
+  B0:      {}                                         # count only (today's UCP)
+  V94:     {h_verified_share: 0.94}                   # placebo: same share as Q
+  V70:     {h_verified_share: 0.70}
+  V40:     {h_verified_share: 0.40}
+  V10:     {h_verified_share: 0.10}                   # labelled stress point
+  D_pol:   {h_distribution: H_polarized}
+  D_plac:  {h_distribution: H_consensus}
+  B4_flip: {flip: true}                               # H also has the higher rating
+
+cells:
+  B0:      {condition: B0, block: full}
+  V40:     {condition: V40, block: full}
+  D_pol:   {condition: D_pol, block: full}
+  V94:     {condition: V94, block: half}
+  V70:     {condition: V70, block: half}
+  V10:     {condition: V10, block: half}
+  D_plac:  {condition: D_plac, block: half}
+  B4_flip: {condition: B4_flip, block: quarter}

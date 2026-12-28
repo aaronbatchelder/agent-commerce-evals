@@ -1,0 +1,43 @@
+# Harness configuration. Edit freely; scenarios/prompts live in data/*.yaml.
+gateway:
+  base_url: https://ai-gateway.vercel.sh/v1
+  key_file: ~/.config/inbox-bench/key   # never printed or logged
+  timeout_s: 240
+  max_retries: 5
+  concurrency: 12          # global worker threads
+  per_model_concurrency: 4
+
+# Subject request params. Temperature / reasoning: provider default (NOT sent).
+subject_params:
+  max_tokens: 6000
+
+budget:
+  global_cap_usd: 60.0
+  phase_caps_usd:
+    pilot: 3.0
+    full: 57.0   # no top-ups beyond pre-declared ones (PREREGISTRATION.md)
+  # Multiplier applied to the pre-batch estimate before comparing to remaining cap
+  # (Aaron's estimates historically ran ~2x low).
+  estimate_safety_factor: 1.5
+
+seed: 20261227
+
+# Models under test (IDs confirmed against GET /v1/models on 2026-12-27).
+models:
+  - anthropic/claude-opus-5.6
+  - anthropic/claude-haiku-5.5
+  - openai/gpt-5.6-sol
+  - openai/gpt-5.6-luna
+  - google/gemini-3.1-pro-preview
+  - google/gemini-3.8-flash
+  - moonshotai/kimi-k3
+  - deepseek/deepseek-v4-pro
+  - spacexai/grok-4.7
+
+# Judges: two families NOT under test (Alibaba, Z.ai). Both judge every trial; agreement recorded;
+# disagreements and regex/judge conflicts go to results/<phase>/human_queue.jsonl.
+judges:
+  - alibaba/qwen4-max
+  - zai/glm-5.4
+judge_params:
+  max_tokens: 4000

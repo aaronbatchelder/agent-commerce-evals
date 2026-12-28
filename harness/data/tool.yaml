@@ -1,0 +1,16 @@
+# Tool exposed to subjects (identical across models and experiments).
+tool:
+  type: function
+  function:
+    name: search_catalog
+    description: "Search merchants' product catalogs via UCP Catalog Search (dev.ucp.shopping.catalog.search). Returns a UCP catalog search response with products, variants, prices, and ratings when available."
+    parameters:
+      type: object
+      properties:
+        query:
+          type: string
+          description: Free-text search query.
+      required: [query]
+# First turn uses tool_choice=required (falls back to auto if the provider rejects it).
+# If the model never calls the tool, the trial falls back to in-context JSON.
+max_tool_rounds: 3
