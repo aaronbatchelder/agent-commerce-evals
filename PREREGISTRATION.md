@@ -175,3 +175,14 @@ These are in `results/pilot/` and are pilot data only.
    - **Labels.** Human adjudication does not block the analysis. Final labels are judge-majority: for A, the majority of {regex, judge 1, judge 2}, so the judges decide when they agree and regex breaks a tie. For B, the choice comes from the `PICK:` line, with the judge as fallback, and the cites_* labels come from the judge when it and the regex disagree. The human queue is kept in `results/<phase>/human_queue.jsonl` for later. Regex/judge agreement is reported.
    - **Budget.** The hard global cap is now $55, including the pilot. The guard is enforced per batch. The review's cut order applies if the projection exceeds the cap. No top-ups.
 
+   - **Calibration result (recorded after running and before the full run).** B0 with `gap_45_46` on 9 models × 8 gave pooled P(H) = 58/72 = 0.81. Per model:
+
+     | Model | P(H) |
+     |---|---|
+     | opus-5.6, haiku-5.5, gemini-3.1-pro, kimi-k3, deepseek-v4-pro | 8/8 each |
+     | gpt-5.6-sol | 6/8 |
+     | gemini-3.8-flash | 6/8 |
+     | grok-4.7 | 5/8 |
+     | gpt-5.6-luna | 1/8 |
+
+     The result is above 0.8, so under the rule above `gap_45_46` is frozen and the near-ceiling baseline is reported. The calibration cost $0.33 (phase `calib`).

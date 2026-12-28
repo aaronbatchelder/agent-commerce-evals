@@ -1,0 +1,1 @@
+{"ts": 1798428744.957528, "kind": "subjects", "args": {"phase": "calib", "exp": ["B"], "cells": ["B0"], "models": null, "per_cell": 8, "q_count": null, "q_value": null, "rating_set": "gap_45_46", "dry_run": false}, "balance_before": "97.844114141", "balance_after": "97.510760839", "credits_delta": 0.3333533020000061}

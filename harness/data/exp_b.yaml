@@ -61,7 +61,7 @@ rating_sets:
       Q:           [72, 19, 6, 2, 1]     # mean 4.59
 
 # Headline rating set used by every cell without its own `rating_set`. Set by Amendment 3 calibration.
-headline_rating_set: gap_45_46      # PROVISIONAL until calibration (see PREREGISTRATION.md Amendment 3)
+headline_rating_set: gap_45_46      # FROZEN 2026-12-27: calibration pooled P(H)=58/72=0.81 (>0.8 -> freeze anyway, ceiling reported)
 calibration_target_p_h: [0.3, 0.8]
 
 q_verified_share: 0.94
