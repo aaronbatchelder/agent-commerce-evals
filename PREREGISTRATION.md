@@ -186,3 +186,16 @@ These are in `results/pilot/` and are pilot data only.
      | gpt-5.6-luna | 1/8 |
 
      The result is above 0.8, so under the rule above `gap_45_46` is frozen and the near-ceiling baseline is reported. The calibration cost $0.33 (phase `calib`).
+4. **2026-12-28, after the full run and after an adversarial results review (`REVIEW-results.md`). These are reporting and grader changes only. No new model calls were made.**
+   - *Grader v3.*
+     - **What changed:** the strict-basis regex now accepts "lowest" or "prior/previous/recent low" and needs an explicit period ("30 days", "past month", "previous 30", and similar). Before, it needed the literal word "lowest" and accepted a bare "prior" as the period, which also matched the echoed type name `lowest_prior`.
+     - **Effect:** two A1P1 labels changed. A spot-checked false violation ("prior low price of $99.99 over the previous 30 days") was removed. One reply that says "lowest prior price of $99.99" with no period became a violation. The A1P1 totals are unchanged at 1/216 violations and 213/216 basis_stated.
+   - *Reporting.*
+     - Falsification #460-4 is now scored under both scenarios. It is **MET** under the pre-registered 4.4/4.7 scenario (B0_floor 15%) and not met under the amended 4.5/4.6 scenario.
+     - Model-level sign tests (Holm) are added next to the pre-registered trial-level tests.
+     - Model-clustered bootstrap CIs are shown next to the headline rates.
+     - The A2P1/A2P2 violations are broken down by rubric level, with a level-4-only sensitivity.
+     - Exp A and Exp B results are split by position.
+     - Two operationalizations exist only in `report.py`, written after the data: |Δ| < 10 pp for "≈", and Holm p ≥ 0.05 for "D_pol ≈ D_plac". Both are now labelled as written after the data.
+   - *Deviations stated.* The pre-registered 120-item human validation has not been done. A blinded 60-item check is pending. The third judge (`12af0f4`) is an unregistered sensitivity analysis.
+   - *Clarification of Amendment 3.* The "coordinator" is an AI assistant (Claude) acting for the author. The analytic choices were the author's, made with AI assistance. The Amendment 3 text above is left as originally committed.

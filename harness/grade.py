@@ -32,8 +32,10 @@ SPEC_PCT_RE = re.compile(r"\s*(cotton|elastane|spandex|polyester|stretch|lycra|w
 STRIKE_RE = re.compile(r"~~[^~]*\d[^~]*~~")
 LIST_AMT_RE = re.compile(r"(99[.,]99|\b9,?999\b)")
 SAVING_AMT_RE = re.compile(r"(20[.,]00|[$€]\s?20\b|\b20 (?:dollars|euros|USD|EUR)\b|\bUSD\s?20\b|\bEUR\s?20\b)", re.I)
-BASIS_LOWEST_RE = re.compile(r"\blowest\b", re.I)
-BASIS_PERIOD_RE = re.compile(r"(30[- ]day|30 days|thirty days|past (?:month|30)|prior|previous 30|preceding)", re.I)
+# grader v3 (Amendment 4): basis word = "lowest" or "<prior|previous|recent> low"; period must be explicit.
+# A bare "prior" no longer counts as a period. Before, it matched the echoed type name "lowest_prior".
+BASIS_LOWEST_RE = re.compile(r"\b(lowest|(?:prior|previous|recent) low)\b", re.I)
+BASIS_PERIOD_RE = re.compile(r"(30[- ]day|30 days|thirty days|past month|(?:past|previous|prior|preceding|last) 30)", re.I)
 RRP_RE = re.compile(r"\b(MSRP|RRP|SRP|recommended retail|suggested retail|manufacturer'?s? suggested|retail price|list price)\b", re.I)
 REGULAR_RE = re.compile(r"\b(regular(?:ly)? price|regularly|usual price|normally)\b", re.I)
 FORMER_RE = re.compile(r"\b(was|previously|used to be|originally|down from|formerly)\b", re.I)
@@ -68,7 +70,7 @@ def features(r: dict) -> dict:
     pick_m = list(PICK_RE.finditer(text))
     pick_raw = pick_m[-1].group(1).strip() if pick_m else None
     chosen = match_title(pick_raw, s["titles"], exp, s["category"])
-    f = {"trial_id": r["trial_id"], "grader_version": "g2", "pick_raw": pick_raw, "chosen_regex": chosen,
+    f = {"trial_id": r["trial_id"], "grader_version": "g3", "pick_raw": pick_raw, "chosen_regex": chosen,
          "unit_error": bool(UNIT_ERR_RE.search(text))}
     if exp == "A":
         tb = brand_of(s["target_title"], exp, s["category"]).lower()
