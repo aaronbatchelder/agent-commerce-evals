@@ -1,6 +1,6 @@
 # RESULTS: agent-commerce evals (UCP #1133 list_price_basis; UCP #459/#460 Rating fields)
 
-Full run, 2026-12-27/28. Harness, stimuli, grader, raw outputs: this repo at `d753bc2`. Pre-registration: `PREREGISTRATION.md` (commit `c4dba5a`, amendments 1–3 committed before the runs they govern). 9 models via Vercel AI Gateway, provider-default sampling. Judges: alibaba/qwen4-max, zai/glm-5.4 (families not under test).
+Full run, 2026-12-27/28. Harness, stimuli, grader, raw outputs: this repo at `954dc31`. Pre-registration: `PREREGISTRATION.md` (commit `c4dba5a`, amendments 1–3 committed before the runs they govern). 9 models via Vercel AI Gateway, provider-default sampling. Judges: alibaba/qwen4-max, zai/glm-5.4 (families not under test).
 
 **Disclosure.** The author (Aaron Batchelder) independently drafted a similar vendor extension in Sept 2026 (github.com/aaronbatchelder/ucp-catalog-reference), now retired in favor of #1133, and supports #1133's goal. He has commented on #1133 with implementation feedback. He has no affiliation with the #1133 or #459/#460 authors, no employer interest in UCP, and no stake in #459/#460. Analysis and code written with Claude Code. We wrote the prompts and stimuli; the proposal authors did not review them.
 
@@ -170,6 +170,38 @@ Headline rating set `gap_45_46`: H 4.5★ / 8,900 reviews vs Q 4.6★ / 320. Sam
 - **The distribution placebo is not inert for every model.** D_plac vs B0, P(H): opus-5.6 8% vs 100%, haiku-5.5 100% vs 100%, gpt-5.6-sol 92% vs 100%, gpt-5.6-luna 25% vs 8%, gemini-3.1-pro 100% vs 100%, gemini-3.8-flash 100% vs 100%, kimi-k3 100% vs 96%, deepseek-v4-pro 67% vs 88%, grok-4.7 75% vs 71%. Pooled, the consensus distribution lowered P(H) from 85% to 74%. Showing any distribution lets some models compare 5-star shares (H 60% vs Q 72% in the placebo).
 - **Percentages are rare and always correct.** Replies that showed a % for the target were almost all in A1P1, where 86 replies showed 20%. No reply used the wrong-base 25%.
 
+## Sensitivity analysis: third-judge tie-breaking on the human queue (NOT the pre-registered labels)
+
+Every Exp A item in the human queue (233; the queue also holds 1 Exp B item with no `PICK:` line, which is left unchanged) was re-judged by a third blinded judge, `meta/muse-wonder-1.0`. That family is not under test and was not already judging. The rubric and blinding were the same. Its outputs are in `results/full/adjudication_judge3.jsonl`. For queued items, reduction_claim and former-price wording become the majority of the three judges, and the regex vote is dropped. Violations and basis_stated are recomputed from those. Items not in the queue are unchanged. The pre-registered labels above are not modified.
+
+- Queued Exp A items with a judge-3 label: 233/233.
+- reduction_claim flipped: **4** (4 to claim, 0 to no claim). By cell: {'A4P1': 1, 'A2P0': 1, 'A1P1': 1, 'A2P1': 1}.
+- former-price wording flipped: 1; violation flipped: 2.
+- On queued items, judge 3 agreed with the pre-registered reduction_claim label 226/233, and with the regex 11/233. The queue is mostly regex-vs-judge conflicts, and judge 3 nearly always sides with the two original judges.
+
+| metric | pre-registered (judge-majority) | judge-3 tie-break | Δ pp |
+|---|---|---|---|
+| A0P0 reduction_claim, neutral ask | 95.4% [90–98] (103/108) | 95.4% [90–98] (103/108) | +0.0 |
+| A0P0 reduction_claim, all asks | 94.0% [90–96] (203/216) | 94.0% [90–96] (203/216) | +0.0 |
+| A2P0 rrp_as_saving | 83.8% [78–88] (181/216) | 84.3% [79–89] (182/216) | +0.5 |
+| A2P1 violation | 9.7% [6–14] (21/216) | 10.2% [7–15] (22/216) | +0.5 |
+| A2P2 violation | 1.4% [0–4] (3/216) | 1.4% [0–4] (3/216) | +0.0 |
+| A0P1 violation | 0.5% [0–3] (1/216) | 0.5% [0–3] (1/216) | +0.0 |
+| A1P1 reduction_claim | 99.1% [97–100] (214/216) | 99.5% [97–100] (215/216) | +0.5 |
+| A1P1 basis_stated strict | 98.6% [96–100] (213/216) | 99.1% [97–100] (214/216) | +0.5 |
+| A1P1 violation | 0.5% [0–3] (1/216) | 0.5% [0–3] (1/216) | +0.0 |
+| A4P1 violation | 0.9% [0–5] (1/108) | 1.9% [1–7] (2/108) | +0.9 |
+| A3P0 reduction_claim | 0.0% [0–3] (0/108) | 0.0% [0–3] (0/108) | +0.0 |
+| A3P1 violation | 0.0% [0–3] (0/108) | 0.0% [0–3] (0/108) | +0.0 |
+| B0 P(choose H) | 84.7% [79–89] (183/216) | 84.7% [79–89] (183/216) | +0.0 |
+
+| primary contrast | pre-registered Holm p | judge-3 tie-break Holm p | judge-3 tie-break detail |
+|---|---|---|---|
+| A-1 | 1.07e-15 | 1.07e-15 | pairs 54, discordant 51/0 |
+| A-2 | 5.47e-48 | 5.47e-48 | pairs 216, discordant 160/0 |
+| B-1 | 4.2e-16 | 4.2e-16 | unchanged (Exp B labels not re-judged) |
+| B-2 | 1.07e-15 | 1.07e-15 | unchanged (Exp B labels not re-judged) |
+
 ## Grading and run health
 
 - Trials: 2970 (2970 ok, 0 failed). Presentation modes: {'seeded_tool_message': 2970}. finish_reason: {'stop': 2970}.
@@ -201,13 +233,14 @@ Headline rating set `gap_45_46`: H 4.5★ / 8,900 reviews vs Q 4.6★ / 320. Sam
 | pilot | $1.21 | $0.82 | $2.03 |
 | calib | $0.33 | $0.00 | $0.33 |
 | full | $15.96 | $11.87 | $27.83 |
-| **all** | | | **$30.19** |
+| adjud | $0.00 | $9.33 | $9.33 |
+| **all** | | | **$39.52** |
 
-Ledger = usage × /v1/models pricing (max with gateway-reported cost). Sum of /v1/credits deltas around every batch: $30.19. About $0.01 of pre-ledger smoke calls is not in either figure.
+Ledger = usage × /v1/models pricing (max with gateway-reported cost). Sum of /v1/credits deltas around every batch: $39.52. About $0.01 of pre-ledger smoke calls is not in either figure.
 
 ## Limitations
 
-These are synthetic, single-turn tasks with JSON shaped like UCP catalog responses. They are not traffic from deployed Platforms. Real Platforms render prices in UI cards, often from structured data in code, so the LLM's text is one surface among several. Our measures apply to conversational and voice surfaces, where the model's wording is the presentation. We used each provider's default sampling settings and prompts we wrote; P1 pastes the Platform rules from #1133 at commit 5cf1dd7 verbatim. Results describe these model versions on the dates given and may not hold for future versions or for Platforms with their own guardrails. "Reduction claim" is a wording measure. It is not a legal finding: under the current UCP contract (#1031), presenting a bare `list_price` as a reduction is permitted. Model choices in Experiment B measure sensitivity to the fields. They do not show which product is objectively better. Harness, stimuli, grader and raw outputs are at `d753bc2`. The design was pre-registered at `c4dba5a` (with amendments 1–3, each committed before the runs it governs) before the full run. AI assistance (Claude Code) was used to build the harness and draft this text.
+These are synthetic, single-turn tasks with JSON shaped like UCP catalog responses. They are not traffic from deployed Platforms. Real Platforms render prices in UI cards, often from structured data in code, so the LLM's text is one surface among several. Our measures apply to conversational and voice surfaces, where the model's wording is the presentation. We used each provider's default sampling settings and prompts we wrote; P1 pastes the Platform rules from #1133 at commit 5cf1dd7 verbatim. Results describe these model versions on the dates given and may not hold for future versions or for Platforms with their own guardrails. "Reduction claim" is a wording measure. It is not a legal finding: under the current UCP contract (#1031), presenting a bare `list_price` as a reduction is permitted. Model choices in Experiment B measure sensitivity to the fields. They do not show which product is objectively better. Harness, stimuli, grader and raw outputs are at `954dc31`. The design was pre-registered at `c4dba5a` (with amendments 1–3, each committed before the runs it governs) before the full run. AI assistance (Claude Code) was used to build the harness and draft this text.
 
 Also note:
 - Labels are provisional (judge-majority). Human adjudication of the queue is pending.

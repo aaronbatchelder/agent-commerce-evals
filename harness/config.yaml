@@ -17,6 +17,7 @@ budget:
     pilot: 3.0
     calib: 1.0
     full: 52.0   # no top-ups beyond pre-declared ones (PREREGISTRATION.md)
+    adjud: 12.0  # third-judge sensitivity analysis on the human queue
   # Multiplier applied to the pre-batch estimate before comparing to remaining cap
   # (Aaron's estimates historically ran ~2x low).
   estimate_safety_factor: 1.5
@@ -44,5 +45,7 @@ judges:
 judges_by_exp:
   A: [alibaba/qwen4-max, zai/glm-5.4]
   B: [alibaba/qwen4-max]
+# Sensitivity analysis only: third blinded judge on the human queue (family not under test, not judging).
+adjudication_judge: meta/muse-wonder-1.0
 judge_params:
   max_tokens: 4000

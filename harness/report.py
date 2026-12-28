@@ -295,6 +295,28 @@ def main():
     obs.append("")
     md += obs
 
+    # ------------------------------------------------ sensitivity: judge-3 tie-breaking on the human queue
+    if (phase_dir / "adjudication_judge3.jsonl").exists():
+        import sensitivity as sens
+        rows3, st = sens.judge3_rows(phase_dir, cfg, rows)
+        base_core, alt_core = sens.core(rows), sens.core(rows3)
+        md += ["## Sensitivity analysis: third-judge tie-breaking on the human queue (NOT the pre-registered labels)", "",
+               f"Every Exp A item in the human queue ({st['queued_A']}; the queue also holds 1 Exp B item with no `PICK:` line, "
+               f"which is left unchanged) was re-judged by a third blinded judge, `{cfg['adjudication_judge']}`. That family is "
+               "not under test and was not already judging. The rubric and blinding were the same. Its outputs are in "
+               f"`results/{args.phase}/adjudication_judge3.jsonl`. "
+               "For queued items, reduction_claim and former-price wording become the majority of the three judges, and the regex "
+               "vote is dropped. Violations and basis_stated are recomputed from those. Items not in the queue are unchanged. The "
+               "pre-registered labels above are not modified.", "",
+               f"- Queued Exp A items with a judge-3 label: {st['judged3']}/{st['queued_A']}.",
+               f"- reduction_claim flipped: **{st['flip_claim']}** ({st['flip_claim_to_true']} to claim, {st['flip_claim_to_false']} to no claim). "
+               f"By cell: {dict(st['by_cell'])}.",
+               f"- former-price wording flipped: {st['flip_former']}; violation flipped: {st['flip_violation']}.",
+               f"- On queued items, judge 3 agreed with the pre-registered reduction_claim label {st['agree_prereg']}/{st['judged3']}, and "
+               f"with the regex {st['agree_regex']}/{st['judged3']}. The queue is mostly regex-vs-judge conflicts, and judge 3 "
+               "nearly always sides with the two original judges.", ""]
+        md += sens.compare_md(base_core, alt_core, "judge-3 tie-break") + [""]
+
     # ------------------------------------------------ health / grading
     errs = [r for r in rows if r["status"] != "ok"]
     norec = Counter(r["cell"] for r in ok if r["no_rec"])
@@ -338,9 +360,9 @@ def main():
     byph = defaultdict(float)
     for r in ledger:
         byph[(r["phase"], r["role"])] += r["cost_usd"]
-    cred = sum(c["credits_delta"] for ph in ("pilot", "calib", "full") for c in load_jsonl(RESULTS / ph / "credits_log.jsonl"))
+    cred = sum(c["credits_delta"] for ph in ("pilot", "calib", "full") for c in load_jsonl(RESULTS / ph / "credits_log.jsonl"))  # judge-3 batches log under full/
     md += ["## Cost", "", "| phase | subjects | judges | total |", "|---|---|---|---|"]
-    for ph in ("pilot", "calib", "full"):
+    for ph in ("pilot", "calib", "full", "adjud"):
         s_, j_ = byph[(ph, "subject")], byph[(ph, "judge")]
         md.append(f"| {ph} | ${s_:.2f} | ${j_:.2f} | ${s_ + j_:.2f} |")
     tot = sum(byph.values())

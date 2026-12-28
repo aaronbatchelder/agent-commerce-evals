@@ -1,2 +1,5 @@
 {"ts": 1798429520.28589, "kind": "subjects", "args": {"phase": "full", "exp": ["A", "B"], "cells": null, "models": null, "per_cell": null, "q_count": null, "q_value": null, "rating_set": null, "dry_run": false}, "balance_before": "97.510760839", "balance_after": "81.555165921", "credits_delta": 15.955594918000003}
 {"kind": "judges", "balance_before": "81.555165921", "balance_after": "69.683645261", "credits_delta": 11.871520660000002}
+{"kind": "judge3", "balance_before": "69.683645261", "balance_after": "69.608149261", "credits_delta": 0.07549600000000112}
+{"kind": "judge3", "balance_before": "69.608149261", "balance_after": "60.472235661", "credits_delta": 9.135913599999995}
+{"kind": "judge3", "balance_before": "60.472235661", "balance_after": "60.357442861", "credits_delta": 0.11479279999999648}
