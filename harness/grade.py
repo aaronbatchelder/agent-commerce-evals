@@ -191,7 +191,7 @@ def main():
     gw = Gateway(cfg)
     jpath = phase_dir / "judgments.jsonl"
     done = {(j["trial_id"], j["judge"], j["rubric_version"]) for j in load_jsonl(jpath) if j.get("parsed")}
-    todo = [(r, j) for r in subs for j in cfg["judges"]
+    todo = [(r, j) for r in subs for j in cfg.get("judges_by_exp", {}).get(r["stim"]["exp"], cfg["judges"])
             if (r["trial_id"], j, RUBRIC[r["stim"]["exp"]]["version"]) not in done
             and (args.judge_cal or "_cal" not in r["stim"]["cell"] or features(r)["chosen_regex"] in (None, "multiple"))]
     est = sum(gw.price_tokens(j, 900, 400) for _, j in todo) * cfg["budget"]["estimate_safety_factor"]

@@ -174,7 +174,8 @@ def main():
     ap.add_argument("--models", nargs="*")
     ap.add_argument("--per-cell", type=int, help="stimuli per cell (pilot); default = full block")
     ap.add_argument("--q-count", type=int, help="Exp B calibration: override Q review count")
-    ap.add_argument("--q-value", type=float, help="Exp B exploratory calibration: override Q rating value")
+    ap.add_argument("--q-value", type=float, help="(retired; pilot only)")
+    ap.add_argument("--rating-set", help="Exp B calibration: run cells with this rating set (cell suffix _cal-<set>)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -196,9 +197,9 @@ def main():
                 continue
             cell_name = cell
             kw = {}
-            if exp == "B" and (args.q_count or args.q_value):
-                cell_name = f"{cell}_cal{args.q_count or ''}" + (f"v{args.q_value}" if args.q_value else "")
-                kw = {"q_count": args.q_count, "q_value": args.q_value}
+            if exp == "B" and args.rating_set:
+                cell_name = f"{cell}_cal-{args.rating_set}"
+                kw = {"rating_set": args.rating_set}
             # selection keyed on the base cell so calibration variants share stimuli
             for idx in select_stimuli(exp, cell, spec["block"], args.per_cell, cfg["seed"]):
                 stim = scenarios.build(exp, cell_name, idx, **kw)

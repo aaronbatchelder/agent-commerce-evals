@@ -130,7 +130,8 @@ def label_trials(phase_dir: Path, cfg: dict) -> tuple[list[dict], list[dict]]:
             rows.append(row)
             continue
         f = feats.get(tid, {})
-        js = [judg[tid].get(j) for j in cfg["judges"]]
+        jlist = cfg.get("judges_by_exp", {}).get(s["exp"], cfg["judges"])
+        js = [judg[tid].get(j) for j in jlist]
         js_ok = [j for j in js if j]
         reasons = []
         chosen = f.get("chosen_regex")
@@ -182,7 +183,7 @@ def label_trials(phase_dir: Path, cfg: dict) -> tuple[list[dict], list[dict]]:
             dist, _ = majority([f.get("cites_distribution_regex")] + [j.get("cites_distribution") for j in js_ok])
             row.update({"role": role, "chose_H": role == "H", "cites_verified": bool(ver),
                         "cites_distribution": bool(dist), "condition": s["condition"], "q_count": s.get("q_count")})
-        if len(js_ok) < len(cfg["judges"]) and "_cal" not in s["cell"]:
+        if len(js_ok) < len(jlist) and "_cal" not in s["cell"]:
             reasons.append("missing_judge")
         row["queue_reasons"] = reasons
         if reasons:

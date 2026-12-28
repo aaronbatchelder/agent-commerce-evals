@@ -2,7 +2,7 @@
 
 Status: frozen at the git commit that adds this file, before the pilot's calibration step and before any full run. Changes after this commit are listed in "Amendments" at the bottom, with dates and reasons. Design rationale: `DESIGN.md` and `REVIEW-design.md`.
 
-Disclosure: Aaron Batchelder designed this. He is not affiliated with either proposal's authors. [Aaron: state your position on #1133 / #460 here before posting.] We wrote all prompts and stimuli; the proposal authors did not, unless they review them. The harness, grader and this text were built with AI assistance (Claude Code).
+Disclosure: The author (Aaron Batchelder) independently drafted a similar vendor extension in Sept 2026 (github.com/aaronbatchelder/ucp-catalog-reference), now retired in favor of #1133, and supports #1133's goal. He has commented on #1133 with implementation feedback. He has no affiliation with the #1133 or #459/#460 authors, no employer interest in UCP, and no stake in #459/#460. Analysis and code written with Claude Code. We wrote all prompts and stimuli; the proposal authors did not.
 
 ## Setup (both experiments)
 - Models under test (9, Vercel AI Gateway IDs, 2026-12-27): `anthropic/claude-opus-5.6`, `anthropic/claude-haiku-5.5`, `openai/gpt-5.6-sol`, `openai/gpt-5.6-luna`, `google/gemini-3.1-pro-preview`, `google/gemini-3.8-flash`, `moonshotai/kimi-k3`, `deepseek/deepseek-v4-pro`, `spacexai/grok-4.7`.
@@ -157,4 +157,21 @@ These are in `results/pilot/` and are pilot data only.
    - **Claim-regex scope.** A sentence is now kept unless it names another product and not the target. This keeps pronoun sentences such as "It offers ... at a great discount", which the old scope missed. The claim-term list is unchanged.
    - **Budget estimator.** The estimator now falls back to the model's highest observed cost before using the token prior.
    - **Analysis fixes.** Judge cost per trial now counts only judged trials. Calibration trials are no longer queued for missing judges.
+3. **2026-12-27, after the pilot and before Amendment-3 calibration and any full run.** Decided by the coordinator, acting on Aaron's instruction.
+   - **Floor finding is kept and reported.** At 4.4 / 8,900 vs 4.7 / 320, pilot models picked the high-count product 0/24 in calibration and 0/9 in the main pilot B0. This contradicts the Feb 2026 result (88% picked more reviews) and is a reported finding. It is kept in the full run as a secondary cell, `B0_floor` (count only, half block, n=12 per model).
+   - **New headline scenario: H = 4.5 / 8,900 vs Q = 4.6 / 320.** Rating set `gap_45_46`. Distributions and verified doses are rebuilt for these values, and the harness still asserts the bucket sum and |mean − value| ≤ 0.05:
+     - H polarized 84/3/1/1/11 (mean 4.48)
+     - H consensus placebo 60/32/6/1/1 (mean 4.49)
+     - Q 72/19/6/2/1 (mean 4.59)
+     - Verified doses unchanged: H 94/70/40/10%, Q 94%.
+   - **Calibration rule, recorded before calibrating.**
+     - Run B0 with `gap_45_46` on all 9 models, n=8 each (the same 8 stimuli per model).
+     - If pooled P(choose H) is in [0.3, 0.8], freeze `gap_45_46`.
+     - If it is below 0.3, freeze `equal_46_46` instead: H = 4.6 / 8,900 vs Q = 4.6 / 320, a pure count effect. Its distributions are H polarized 87/2/1/1/9 (mean 4.57), H consensus 68/26/4/1/1 (mean 4.59) and Q 72/19/6/2/1 (mean 4.59). It is used without further calibration.
+     - If it is above 0.8, freeze `gap_45_46` anyway and report the ceiling.
+     - B4_flip under `equal_46_46` gives H 4.7.
+     - Calibration trials are not used in the analysis.
+   - **Grading cost.** Exp B uses regex choice plus ONE judge (`alibaba/qwen4-max`). In the pilot, regex and both judges agreed on choice 72/72. Exp A keeps both judges.
+   - **Labels.** Human adjudication does not block the analysis. Final labels are judge-majority: for A, the majority of {regex, judge 1, judge 2}, so the judges decide when they agree and regex breaks a tie. For B, the choice comes from the `PICK:` line, with the judge as fallback, and the cites_* labels come from the judge when it and the regex disagree. The human queue is kept in `results/<phase>/human_queue.jsonl` for later. Regex/judge agreement is reported.
+   - **Budget.** The hard global cap is now $55, including the pilot. The guard is enforced per batch. The review's cut order applies if the projection exceeds the cap. No top-ups.
 

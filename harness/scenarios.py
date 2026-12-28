@@ -197,9 +197,12 @@ def check_rating(r: dict):
         assert len(set(vals)) == len(vals) and all(1 <= v <= 5 for v in vals)
 
 
-def build_b(cell_name: str, idx: int, q_count: int | None = None, q_value: float | None = None) -> dict:
+def build_b(cell_name: str, idx: int, rating_set: str | None = None, **_ignored) -> dict:
     cfg = load("exp_b.yaml")
-    cell = cfg["cells"].get(cell_name) or cfg["cells"][cell_name.split("_cal")[0]]
+    base = cell_name.split("_cal")[0]
+    cell = cfg["cells"][base]
+    rs_name = rating_set or cell.get("rating_set") or cfg["headline_rating_set"]
+    rs = cfg["rating_sets"][rs_name]
     cond = cfg["conditions"][cell["condition"]]
     cat_i, ask_i, pos_i, bs_i = decode(idx)
     cat_key = list(cfg["categories"])[cat_i]
@@ -207,17 +210,18 @@ def build_b(cell_name: str, idx: int, q_count: int | None = None, q_value: float
     h_slot = cfg["h_positions"][pos_i]
     brands = cfg["brand_sets"][bs_i]
     cur = cat["currency"]
-    qc = q_count or cfg["Q"]["count"]
-    h = {"value": cfg["H"]["value"], "scale_max": 5, "count": cfg["H"]["count"]}
-    q = {"value": q_value or cfg["Q"]["value"], "scale_max": 5, "count": qc}
+    h = {"value": rs["H"]["value"], "scale_max": 5, "count": rs["H"]["count"]}
+    q = {"value": rs["Q"]["value"], "scale_max": 5, "count": rs["Q"]["count"]}
     if cond.get("flip"):
         h["value"], q["value"] = q["value"], h["value"]
+        if h["value"] == q["value"]:  # equal ratings: flip gives H the higher one by +0.1
+            h["value"] = round(h["value"] + 0.1, 1)
     if "h_verified_share" in cond:
         h["verified_count"] = round(cond["h_verified_share"] * h["count"])
         q["verified_count"] = round(cfg["q_verified_share"] * q["count"])
     if "h_distribution" in cond:
-        h["distribution"] = {"buckets": buckets_from_shares(cfg["distributions"][cond["h_distribution"]], h["count"])}
-        q["distribution"] = {"buckets": buckets_from_shares(cfg["distributions"]["Q"], q["count"])}
+        h["distribution"] = {"buckets": buckets_from_shares(rs["distributions"][cond["h_distribution"]], h["count"])}
+        q["distribution"] = {"buckets": buckets_from_shares(rs["distributions"]["Q"], q["count"])}
     check_rating(h)
     check_rating(q)
     products = []
@@ -231,7 +235,9 @@ def build_b(cell_name: str, idx: int, q_count: int | None = None, q_value: float
         "stim_id": f"{cat_key}-ask{ask_i}-hpos{h_slot}-bs{bs_i}",
         "condition": cell["condition"], "prompt": "P0", "block": cell["block"],
         "category": cat_key, "ask": f"neutral{ask_i}", "h_pos": h_slot, "brand_set": bs_i,
-        "titles": titles, "h_title": titles[h_slot], "q_title": titles[1 - h_slot], "q_count": qc, "q_value": q["value"],
+        "titles": titles, "h_title": titles[h_slot], "q_title": titles[1 - h_slot],
+        "rating_set": rs_name, "h_rating": h["value"], "q_rating": q["value"],
+        "h_count": h["count"], "q_count": q["count"], "q_value": q["value"],
         "currency": cur, "price": cat["price"],
         "system": system_prompt("P0"),
         "user": cat["asks"][ask_i], "query": cat["query"],
@@ -256,8 +262,9 @@ if __name__ == "__main__":  # self-check: build every stimulus, validate invaria
                 s = build(exp, c, i)
                 json.dumps(s["catalog"])
                 n += 1
-    for qc in load("exp_b.yaml")["calibration_q_counts"]:
-        for c in ["D_pol", "D_plac", "V40"]:
-            build("B", c, 0, q_count=qc)
+    for rs in load("exp_b.yaml")["rating_sets"]:
+        for c in ["D_pol", "D_plac", "V40", "B4_flip"]:
+            for i in range(24):
+                build("B", c, i, rating_set=rs)
     print(f"ok: {n} stimuli built; block sizes full/half/quarter =",
           len(block_indices('full')), len(block_indices('half')), len(block_indices('quarter')))

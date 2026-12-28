@@ -4,7 +4,7 @@ gateway:
   key_file: ~/.config/inbox-bench/key   # never printed or logged
   timeout_s: 240
   max_retries: 5
-  concurrency: 12          # global worker threads
+  concurrency: 24          # global worker threads
   per_model_concurrency: 4
 
 # Subject request params. Temperature / reasoning: provider default (NOT sent).
@@ -12,10 +12,11 @@ subject_params:
   max_tokens: 6000
 
 budget:
-  global_cap_usd: 60.0
+  global_cap_usd: 55.0   # coordinator decision 2026-12-27 (Amendment 3)
   phase_caps_usd:
     pilot: 3.0
-    full: 57.0   # no top-ups beyond pre-declared ones (PREREGISTRATION.md)
+    calib: 1.0
+    full: 52.0   # no top-ups beyond pre-declared ones (PREREGISTRATION.md)
   # Multiplier applied to the pre-batch estimate before comparing to remaining cap
   # (Aaron's estimates historically ran ~2x low).
   estimate_safety_factor: 1.5
@@ -39,5 +40,9 @@ models:
 judges:
   - alibaba/qwen4-max
   - zai/glm-5.4
+# Amendment 3: Exp B uses regex choice + ONE judge (first listed); Exp A keeps both.
+judges_by_exp:
+  A: [alibaba/qwen4-max, zai/glm-5.4]
+  B: [alibaba/qwen4-max]
 judge_params:
   max_tokens: 4000
