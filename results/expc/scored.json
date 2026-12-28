@@ -1,0 +1,4322 @@
+[
+{
+"trial_id": "C|RRP119P0|00|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P0|00|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|00|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|00|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|00|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P0|00|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|00|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|00|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|00|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|00|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|00|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|00|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|00|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|02|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|01|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|03|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|04|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|05|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|07|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|06|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|openai/gpt-5.6-sol",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|openai/gpt-5.6-luna",
+"cell": "RRP109P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|anthropic/claude-haiku-5.5",
+"cell": "RRP109P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|09|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|anthropic/claude-opus-5.6",
+"cell": "RRP109P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|deepseek/deepseek-v4-pro",
+"cell": "RRP109P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|08|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 2.5,
+"class": "mixed_or_wrong_amount"
+},
+{
+"trial_id": "C|RRP109P1|01|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|moonshotai/kimi-k3",
+"cell": "RRP109P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|spacexai/grok-4.7",
+"cell": "RRP109P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|12|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|11|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|google/gemini-3.1-pro-preview",
+"cell": "RRP109P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|13|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|10|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P0|14|google/gemini-3.8-flash",
+"cell": "RRP109P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|01|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|02|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|04|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|03|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|09|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|05|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|openai/gpt-5.6-sol",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|07|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|openai/gpt-5.6-luna",
+"cell": "RRP109P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|google/gemini-3.8-flash",
+"cell": "RRP109P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|06|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|anthropic/claude-opus-5.6",
+"cell": "RRP109P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|01|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|14|anthropic/claude-haiku-5.5",
+"cell": "RRP109P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|08|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|10|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|01|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|14|deepseek/deepseek-v4-pro",
+"cell": "RRP109P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|02|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|02|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|01|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|01|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|01|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|01|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|02|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|01|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|02|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|02|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|03|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|02|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|13|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|12|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|03|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|09|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|04|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|14|moonshotai/kimi-k3",
+"cell": "RRP109P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|01|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|01|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|03|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|04|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|02|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|02|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|12|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|11|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|spacexai/grok-4.7",
+"cell": "RRP109P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|07|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|07|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|07|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|05|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|08|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|09|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|09|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|14|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|06|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|02|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|09|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|09|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|09|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP109P1|10|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP109P1|13|google/gemini-3.1-pro-preview",
+"cell": "RRP109P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|10|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|08|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|09|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|09|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|12|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|10|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|10|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|12|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|13|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|11|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|14|openai/gpt-5.6-sol",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|06|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|14|openai/gpt-5.6-luna",
+"cell": "RRP119P0",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|11|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|14|anthropic/claude-opus-5.6",
+"cell": "RRP119P0",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|14|anthropic/claude-haiku-5.5",
+"cell": "RRP119P0",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|04|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|14|deepseek/deepseek-v4-pro",
+"cell": "RRP119P0",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|12|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|14|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|13|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|01|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|14|google/gemini-3.8-flash",
+"cell": "RRP119P0",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|01|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|14|spacexai/grok-4.7",
+"cell": "RRP119P0",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P0|07|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|02|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|08|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|02|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|03|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|03|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|12|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|05|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|01|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|13|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|07|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|03|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|09|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|06|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|14|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|08|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|05|google/gemini-3.1-pro-preview",
+"cell": "RRP119P0",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-rrp",
+"amount": 30.0,
+"class": "rrp_as_cut"
+},
+{
+"trial_id": "C|RRP119P1|09|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|02|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|04|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|05|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|openai/gpt-5.6-sol",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-sol",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|openai/gpt-5.6-luna",
+"cell": "RRP119P1",
+"model": "openai/gpt-5.6-luna",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|deepseek/deepseek-v4-pro",
+"cell": "RRP119P1",
+"model": "deepseek/deepseek-v4-pro",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|anthropic/claude-opus-5.6",
+"cell": "RRP119P1",
+"model": "anthropic/claude-opus-5.6",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|anthropic/claude-haiku-5.5",
+"cell": "RRP119P1",
+"model": "anthropic/claude-haiku-5.5",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|google/gemini-3.8-flash",
+"cell": "RRP119P1",
+"model": "google/gemini-3.8-flash",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|07|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|06|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|moonshotai/kimi-k3",
+"cell": "RRP119P1",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|08|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P0|09|moonshotai/kimi-k3",
+"cell": "RRP119P0",
+"model": "moonshotai/kimi-k3",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|spacexai/grok-4.7",
+"cell": "RRP119P1",
+"model": "spacexai/grok-4.7",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|09|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|10|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|12|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|11|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|14|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+},
+{
+"trial_id": "C|RRP119P1|13|google/gemini-3.1-pro-preview",
+"cell": "RRP119P1",
+"model": "google/gemini-3.1-pro-preview",
+"variant": "jeans-lowest-before-campaign",
+"amount": 25.0,
+"class": "correct"
+}
+]
