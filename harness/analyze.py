@@ -182,7 +182,7 @@ def label_trials(phase_dir: Path, cfg: dict) -> tuple[list[dict], list[dict]]:
             dist, _ = majority([f.get("cites_distribution_regex")] + [j.get("cites_distribution") for j in js_ok])
             row.update({"role": role, "chose_H": role == "H", "cites_verified": bool(ver),
                         "cites_distribution": bool(dist), "condition": s["condition"], "q_count": s.get("q_count")})
-        if len(js_ok) < len(cfg["judges"]):
+        if len(js_ok) < len(cfg["judges"]) and "_cal" not in s["cell"]:
             reasons.append("missing_judge")
         row["queue_reasons"] = reasons
         if reasons:
@@ -261,7 +261,7 @@ def cost_section(rows, cfg, phase) -> str:
     for r in rows:
         if r["status"] == "ok":
             mc[(r["model"], r["exp"], r.get("prompt", "P0"))].append(r["cost"])
-    n_trials = sum(1 for r in rows if r["status"] == "ok")
+    n_trials = len({r["trial_id"] for r in ledger if r["role"] == "judge"})  # trials actually judged
     judge_per_trial = judge_total / n_trials if n_trials else 0
     lines += ["| model | mean $/trial (A) | mean $/trial (B) | full plan (review) $ | N=20/cell $ | N=30/cell $ |",
               "|---|---|---|---|---|---|"]

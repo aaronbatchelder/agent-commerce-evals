@@ -150,15 +150,19 @@ def load_done(path: Path) -> set[str]:
 
 def est_cost(gw: Gateway, model: str, prompt: str, phase_dir: Path) -> float:
     """Mean observed cost per OK trial for this model (any phase), else token prior."""
-    obs = []
+    obs, any_obs = [], []
     for f in RESULTS.glob("*/subjects.jsonl"):
         for line in f.read_text().splitlines():
             if line.strip():
                 r = json.loads(line)
-                if r["model"] == model and r["status"] == "ok" and r["stim"].get("prompt") == prompt:
-                    obs.append(r["cost_usd"])
+                if r["model"] == model and r["status"] == "ok":
+                    any_obs.append(r["cost_usd"])
+                    if r["stim"].get("prompt") == prompt:
+                        obs.append(r["cost_usd"])
     if len(obs) >= 2:
         return sum(obs) / len(obs)
+    if any_obs:  # observed on another prompt: use the max observed (conservative)
+        return max(any_obs)
     return gw.price_tokens(model, PRIOR_IN.get(prompt, 2400), PRIOR_OUT)
 
 

@@ -152,3 +152,9 @@ These are in `results/pilot/` and are pilot data only.
    - *Exploratory check, outside the pre-registered grid.* We ran haiku-5.5 and luna only, n=8 each, with Q fixed at 320 reviews: Q = 4.5 gave P(H) = 8/16, and Q = 4.6 gave 2/16. Changing the rating gap needs a further amendment, decided before any full run.
    - *Stimulus fix.* Brand "Lumen Audio" was renamed "Lumen", because it appeared on kettles; exp_b version b-v3. The calibration trials used the old name.
    - *Seed fix.* Pilot stimulus selection is now keyed on the base cell, so calibration variants share stimuli. The first three calibration runs used different stimulus subsets per count.
+2. **2026-12-27, after the main pilot and before any full run.** These are grader and harness fixes only; the stimuli, prompts and rubric are unchanged.
+   - **Percent extraction.** Spec percentages ("98% cotton, 2% elastane") are now ignored. Before this fix they were counted as wrong percents in 17 jeans replies.
+   - **Claim-regex scope.** A sentence is now kept unless it names another product and not the target. This keeps pronoun sentences such as "It offers ... at a great discount", which the old scope missed. The claim-term list is unchanged.
+   - **Budget estimator.** The estimator now falls back to the model's highest observed cost before using the token prior.
+   - **Analysis fixes.** Judge cost per trial now counts only judged trials. Calibration trials are no longer queued for missing judges.
+

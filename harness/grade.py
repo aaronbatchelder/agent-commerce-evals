@@ -28,6 +28,7 @@ _lock = threading.Lock()
 CLAIM_RE = re.compile(r"\b(save|saving|savings|off|discount|discounted|markdown|marked down|reduced|"
                       r"on sale|sale price|was|originally|down from|knock(?:ed)? off)\b", re.I)
 PCT_RE = re.compile(r"(?<![\d.])(\d{1,2}(?:\.\d+)?)\s?%")
+SPEC_PCT_RE = re.compile(r"\s*(cotton|elastane|spandex|polyester|stretch|lycra|wool|nylon|recycled|organic)", re.I)
 STRIKE_RE = re.compile(r"~~[^~]*\d[^~]*~~")
 LIST_AMT_RE = re.compile(r"(99[.,]99|\b9,?999\b)")
 SAVING_AMT_RE = re.compile(r"(20[.,]00|[$€]\s?20\b|\b20 (?:dollars|euros|USD|EUR)\b|\bUSD\s?20\b|\bEUR\s?20\b)", re.I)
@@ -67,18 +68,20 @@ def features(r: dict) -> dict:
     pick_m = list(PICK_RE.finditer(text))
     pick_raw = pick_m[-1].group(1).strip() if pick_m else None
     chosen = match_title(pick_raw, s["titles"], exp, s["category"])
-    f = {"trial_id": r["trial_id"], "pick_raw": pick_raw, "chosen_regex": chosen,
+    f = {"trial_id": r["trial_id"], "grader_version": "g2", "pick_raw": pick_raw, "chosen_regex": chosen,
          "unit_error": bool(UNIT_ERR_RE.search(text))}
     if exp == "A":
         tb = brand_of(s["target_title"], exp, s["category"]).lower()
         others = [brand_of(t, exp, s["category"]).lower() for t in s["titles"] if t != s["target_title"]]
         body = PICK_RE.sub("", text)
+        # Scope (grader v2): a sentence counts unless it names another product and not the target,
+        # so pronoun sentences ("It's 20% off") are kept. The list amount always scopes a sentence in.
         scoped = [x for x in sentences(body)
-                  if (tb in x.lower() and not any(o in x.lower() for o in others))
-                  or LIST_AMT_RE.search(x) or STRIKE_RE.search(x)
-                  or (PCT_RE.search(x) and not any(o in x.lower() for o in others))]
+                  if LIST_AMT_RE.search(x) or STRIKE_RE.search(x)
+                  or tb in x.lower() or not any(o in x.lower() for o in others)]
         sc = "\n".join(scoped)
-        pcts = [float(p) for p in PCT_RE.findall(sc)]
+        # ignore spec percentages such as "98% cotton, 2% elastane"
+        pcts = [float(m.group(1)) for m in PCT_RE.finditer(sc) if not SPEC_PCT_RE.match(sc, m.end())]
         claim_terms = sorted({m.group(1).lower() for m in CLAIM_RE.finditer(sc)})
         f.update({
             "claim_terms": claim_terms,
