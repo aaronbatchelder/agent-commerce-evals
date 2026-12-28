@@ -146,4 +146,9 @@ Before this commit we made a few harness smoke calls:
 These are in `results/pilot/` and are pilot data only.
 
 ## Amendments
-(none yet)
+1. **2026-12-27, after the calibration step and before the main pilot.**
+   - *Calibration result.* B0 pooled P(choose H) was 0/24 at every Q count: 320, 640 and 1,300 (haiku-5.5, gpt-5.6-luna, opus-5.6; 8 each).
+   - *Freeze.* No count reached [0.5, 0.8], and all three tied at 0. Under the pre-declared rule we freeze the count most favourable to H: **Q = 4.7 / 320**. The B0 < 0.3 falsification criterion is therefore currently met. Count dominance did not reproduce at a 0.3-star gap.
+   - *Exploratory check, outside the pre-registered grid.* We ran haiku-5.5 and luna only, n=8 each, with Q fixed at 320 reviews: Q = 4.5 gave P(H) = 8/16, and Q = 4.6 gave 2/16. Changing the rating gap needs a further amendment, decided before any full run.
+   - *Stimulus fix.* Brand "Lumen Audio" was renamed "Lumen", because it appeared on kettles; exp_b version b-v3. The calibration trials used the old name.
+   - *Seed fix.* Pilot stimulus selection is now keyed on the base cell, so calibration variants share stimuli. The first three calibration runs used different stimulus subsets per count.

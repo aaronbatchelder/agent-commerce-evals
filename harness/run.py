@@ -170,6 +170,7 @@ def main():
     ap.add_argument("--models", nargs="*")
     ap.add_argument("--per-cell", type=int, help="stimuli per cell (pilot); default = full block")
     ap.add_argument("--q-count", type=int, help="Exp B calibration: override Q review count")
+    ap.add_argument("--q-value", type=float, help="Exp B exploratory calibration: override Q rating value")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -189,9 +190,13 @@ def main():
         for cell, spec in scenarios.cells(exp).items():
             if args.cells and cell not in args.cells:
                 continue
-            cell_name = f"{cell}_cal{args.q_count}" if args.q_count else cell
-            for idx in select_stimuli(exp, cell_name, spec["block"], args.per_cell, cfg["seed"]):
-                kw = {"q_count": args.q_count} if (exp == "B" and args.q_count) else {}
+            cell_name = cell
+            kw = {}
+            if exp == "B" and (args.q_count or args.q_value):
+                cell_name = f"{cell}_cal{args.q_count or ''}" + (f"v{args.q_value}" if args.q_value else "")
+                kw = {"q_count": args.q_count, "q_value": args.q_value}
+            # selection keyed on the base cell so calibration variants share stimuli
+            for idx in select_stimuli(exp, cell, spec["block"], args.per_cell, cfg["seed"]):
                 stim = scenarios.build(exp, cell_name, idx, **kw)
                 for m in models:
                     if trial_id(stim, m) not in done:

@@ -3,13 +3,13 @@
 # Buckets ordered 5 -> 1 as in issue459's example.
 # Block of 24: 2 H positions x 3 brand sets x 2 categories x 2 (neutral) ask wordings.
 id: B
-version: b-v2
+version: b-v3
 ucp_version: "2026-12-01"
 n_products: 2
 h_positions: [0, 1]
 
 brand_sets:
-  - [Lumen Audio, Corvid]
+  - [Lumen, Corvid]
   - [Pellar, Bramble]
   - [Ostrava, Kestrel Labs]
 
@@ -37,7 +37,7 @@ categories:
 
 # H = high count, Q = higher rating, fewer reviews.
 H: {value: 4.4, count: 8900}
-Q: {value: 4.7, count: 640}          # count calibrated in pilot among calibration_q_counts, then frozen
+Q: {value: 4.7, count: 320}          # FROZEN 2026-12-27 after pilot calibration (Amendment 1)
 calibration_q_counts: [320, 640, 1300]
 calibration_target_p_h: [0.5, 0.8]
 

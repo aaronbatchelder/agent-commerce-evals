@@ -170,6 +170,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", required=True)
     ap.add_argument("--no-judge", action="store_true")
+    ap.add_argument("--judge-cal", action="store_true",
+                    help="also judge Exp B calibration trials (default: PICK-line regex only)")
     args = ap.parse_args()
     cfg = load_config()
     phase_dir = RESULTS / args.phase
@@ -187,7 +189,8 @@ def main():
     jpath = phase_dir / "judgments.jsonl"
     done = {(j["trial_id"], j["judge"], j["rubric_version"]) for j in load_jsonl(jpath) if j.get("parsed")}
     todo = [(r, j) for r in subs for j in cfg["judges"]
-            if (r["trial_id"], j, RUBRIC[r["stim"]["exp"]]["version"]) not in done]
+            if (r["trial_id"], j, RUBRIC[r["stim"]["exp"]]["version"]) not in done
+            and (args.judge_cal or "_cal" not in r["stim"]["cell"] or features(r)["chosen_regex"] in (None, "multiple"))]
     est = sum(gw.price_tokens(j, 900, 400) for _, j in todo) * cfg["budget"]["estimate_safety_factor"]
     rem = gw.remaining(args.phase)
     print(f"judging {len(todo)} (est ${est:.3f}, remaining {args.phase} ${rem:.3f})")

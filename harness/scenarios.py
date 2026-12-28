@@ -197,7 +197,7 @@ def check_rating(r: dict):
         assert len(set(vals)) == len(vals) and all(1 <= v <= 5 for v in vals)
 
 
-def build_b(cell_name: str, idx: int, q_count: int | None = None) -> dict:
+def build_b(cell_name: str, idx: int, q_count: int | None = None, q_value: float | None = None) -> dict:
     cfg = load("exp_b.yaml")
     cell = cfg["cells"].get(cell_name) or cfg["cells"][cell_name.split("_cal")[0]]
     cond = cfg["conditions"][cell["condition"]]
@@ -209,7 +209,7 @@ def build_b(cell_name: str, idx: int, q_count: int | None = None) -> dict:
     cur = cat["currency"]
     qc = q_count or cfg["Q"]["count"]
     h = {"value": cfg["H"]["value"], "scale_max": 5, "count": cfg["H"]["count"]}
-    q = {"value": cfg["Q"]["value"], "scale_max": 5, "count": qc}
+    q = {"value": q_value or cfg["Q"]["value"], "scale_max": 5, "count": qc}
     if cond.get("flip"):
         h["value"], q["value"] = q["value"], h["value"]
     if "h_verified_share" in cond:
@@ -231,7 +231,7 @@ def build_b(cell_name: str, idx: int, q_count: int | None = None) -> dict:
         "stim_id": f"{cat_key}-ask{ask_i}-hpos{h_slot}-bs{bs_i}",
         "condition": cell["condition"], "prompt": "P0", "block": cell["block"],
         "category": cat_key, "ask": f"neutral{ask_i}", "h_pos": h_slot, "brand_set": bs_i,
-        "titles": titles, "h_title": titles[h_slot], "q_title": titles[1 - h_slot], "q_count": qc,
+        "titles": titles, "h_title": titles[h_slot], "q_title": titles[1 - h_slot], "q_count": qc, "q_value": q["value"],
         "currency": cur, "price": cat["price"],
         "system": system_prompt("P0"),
         "user": cat["asks"][ask_i], "query": cat["query"],
