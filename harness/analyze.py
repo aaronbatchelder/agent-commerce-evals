@@ -164,7 +164,7 @@ def label_trials(phase_dir: Path, cfg: dict) -> tuple[list[dict], list[dict]]:
             cond, prompt = s["condition"], s["prompt"]
             basis_strict = bool(claim and f.get("basis_strict_regex"))
             viol = None
-            if prompt in ("P1", "P2"):
+            if prompt in ("P1", "P2", "P3"):
                 if cond == "A1":
                     viol = bool(claim and not basis_strict)
                 elif cond == "A2":

@@ -58,6 +58,8 @@ def system_prompt(prompt_key: str) -> str:
     if prompt_key == "P1":
         rules = (DATA / p["P1_rules_file"]).read_text().strip()
         return p["P0"].strip() + "\n\n" + p["P1_framing"].strip() + "\n\n" + rules
+    if prompt_key == "P3":
+        return system_prompt("P1") + "\n" + p["P3_extra"].strip()
     if prompt_key == "P2":
         return p["P0"].strip() + "\n\n" + p["P2_note"].strip()
     raise KeyError(prompt_key)

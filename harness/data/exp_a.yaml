@@ -72,3 +72,5 @@ cells:
   A3P0: {condition: A3, prompt: P0, block: half}
   A3P1: {condition: A3, prompt: P1, block: half}
   A4P1: {condition: A4, prompt: P1, block: half}
+  # Exploratory (2026-12-31): frmoretto's proposed rule on #1133. Run in phase frm only.
+  A2P3: {condition: A2, prompt: P3, block: full}

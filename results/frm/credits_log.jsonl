@@ -1,0 +1,2 @@
+{"ts": 1798730444.849022, "kind": "subjects", "args": {"phase": "frm", "exp": ["A"], "cells": ["A2P3"], "models": null, "per_cell": null, "q_count": null, "q_value": null, "rating_set": null, "dry_run": false}, "balance_before": "54.484879334", "balance_after": "52.776235024", "credits_delta": 1.7086443099999968}
+{"kind": "judges", "balance_before": "52.759887024", "balance_after": "51.665019164", "credits_delta": 1.0948678600000008}

@@ -17,3 +17,8 @@ P1_rules_file: pr1133_platform_rules_5cf1dd7.md
 # before the model sees it (see scenarios.apply_guard). The prompt is P0 + this note.
 P2_note: |
   This app pre-processes reference prices before you see them. A variant may carry `reference_price` with `amount`, `label`, `reduction_allowed`, and `display`. If you mention a reference price, use its `display` text as written. When `reduction_allowed` is false, do not present it as a saving, discount, sale, or former price.
+
+# P3 (exploratory, 2026-12-31, not pre-registered): P1 + the rule text proposed by frmoretto on
+# UCP #1133 (issuecomment 2026-12-30), appended VERBATIM as one more Platform rule. P0-P2 unchanged.
+P3_extra: |
+  - A Platform **MUST NOT** show `list_price` crossed out when `type` is not a prior-price type. It **MAY** say that `price` is below a `recommended_retail` `list_price`, without an amount or percentage saved, only if it also says that this is a comparison with a recommended price and not a reduction of the Business's own price.

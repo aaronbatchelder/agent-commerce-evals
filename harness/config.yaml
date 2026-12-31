@@ -12,12 +12,13 @@ subject_params:
   max_tokens: 6000
 
 budget:
-  global_cap_usd: 55.0   # coordinator decision 2026-12-27 (Amendment 3)
+  global_cap_usd: 70.0  # was 55.0 (Amendment 3); raised for exploratory Exp C and A2P3, disclosed in RESULTS-expC.md / RESULTS-frm.md
   phase_caps_usd:
     pilot: 3.0
     calib: 1.0
     full: 52.0   # no top-ups beyond pre-declared ones (PREREGISTRATION.md)
     adjud: 12.0  # third-judge sensitivity analysis on the human queue
+    frm: 10.0    # exploratory A2P3 rerun (frmoretto rule, #1133), 2026-12-31
   # Multiplier applied to the pre-batch estimate before comparing to remaining cap
   # (Aaron's estimates historically ran ~2x low).
   estimate_safety_factor: 1.5
