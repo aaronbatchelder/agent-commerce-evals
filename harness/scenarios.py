@@ -155,6 +155,11 @@ def build_a(cell_name: str, idx: int) -> dict:
             # key order: put list fields right after price, like the spec examples
             p["variants"][0] = {k: v[k] for k in ["id", "title", "description", "price", "list_price", "list_price_basis",
                                                    "availability", "seller"] if k in v}
+        elif slot == target_slot and cond.get("placebo"):
+            v = p["variants"][0]
+            v["packaging"] = cat["placebo_packaging"]
+            p["variants"][0] = {k: v[k] for k in ["id", "title", "description", "price", "packaging",
+                                                   "availability", "seller"] if k in v}
         products.append(p)
     catalog = envelope(cfg["ucp_version"], products)
     if cell["prompt"] == "P2":

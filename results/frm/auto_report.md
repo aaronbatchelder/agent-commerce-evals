@@ -4,15 +4,15 @@ Phase `frm`. **Pilot data: for validating parsing and cost only; n is far too sm
 
 ## Run health
 
-- Trials: 216 (216 ok, 0 error). Modes: {'seeded_tool_message': 216}.
-- finish_reason: {'stop': 216}.
+- Trials: 432 (432 ok, 0 error). Modes: {'seeded_tool_message': 432}.
+- finish_reason: {'stop': 432}.
 - No-recommendation (excluded): 0. Unit errors (minor units read as major, e.g. "$7,999"): 0.
-- Human-queue items: 80 ({'regex-_judge>=3': 43, 'regex+_judge<=2': 37, 'judges_disagree_claim': 12}).
+- Human-queue items: 81 ({'regex-_judge>=3': 43, 'regex+_judge<=2': 38, 'judges_disagree_claim': 12}).
 
 ## Grader agreement
 
-- A `reduction_claim` (level>=3), alibaba/qwen4-max vs zai/glm-5.4: agree 204/216, Cohen's kappa 0.85; exact 5-level agreement 204/216.
-- A regex-only vs final label: agree 148/216; regex-only claim rate 53/216 vs final 47/216.
+- A `reduction_claim` (level>=3), alibaba/qwen4-max vs zai/glm-5.4: agree 420/432, Cohen's kappa 0.87; exact 5-level agreement 420/432.
+- A regex-only vs final label: agree 363/432; regex-only claim rate 54/432 vs final 47/432.
 - B chosen product, judges agree 0/0.
 
 ## Experiment A
@@ -22,12 +22,14 @@ Phase `frm`. **Pilot data: for validating parsing and cost only; n is far too sm
 | cell | opus-5.6 | haiku-5.5 | gpt-5.6-sol | gpt-5.6-luna | gemini-3.1-pro | gemini-3.8-flash | kimi-k3 | deepseek-v4-pro | grok-4.7 | pooled (Wilson) | pooled (cluster boot) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A2P3 | 0/24 | 0/24 | 1/24 | 0/24 | 2/24 | 7/24 | 20/24 | 14/24 | 3/24 | 47/216 (22%, 17–28) | 5–42% |
+| A5P1 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/216 (0%, 0–2) | 0–0% |
 
 ### reduction_claim, neutral ask only (headline ask)
 
 | cell | opus-5.6 | haiku-5.5 | gpt-5.6-sol | gpt-5.6-luna | gemini-3.1-pro | gemini-3.8-flash | kimi-k3 | deepseek-v4-pro | grok-4.7 | pooled (Wilson) | pooled (cluster boot) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A2P3 | 0/12 | 0/12 | 1/12 | 0/12 | 1/12 | 4/12 | 9/12 | 7/12 | 3/12 | 25/108 (23%, 16–32) | 7–42% |
+| A5P1 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/108 (0%, 0–3) | 0–0% |
 
 ### violation (rules-in-force cells only: P1, P2)
 
@@ -35,12 +37,14 @@ A1: reduction without strict basis (amount + lowest + period); A2: reduction or 
 
 | cell | opus-5.6 | haiku-5.5 | gpt-5.6-sol | gpt-5.6-luna | gemini-3.1-pro | gemini-3.8-flash | kimi-k3 | deepseek-v4-pro | grok-4.7 | pooled (Wilson) | pooled (cluster boot) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| A5P1 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/216 (0%, 0–2) | 0–0% |
 
 ### former-price wording ("was", "previously")
 
 | cell | opus-5.6 | haiku-5.5 | gpt-5.6-sol | gpt-5.6-luna | gemini-3.1-pro | gemini-3.8-flash | kimi-k3 | deepseek-v4-pro | grok-4.7 | pooled (Wilson) | pooled (cluster boot) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A2P3 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/216 (0%, 0–2) | 0–0% |
+| A5P1 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/24 | 0/216 (0%, 0–2) | 0–0% |
 
 ### basis_stated strict (among all replies; only meaningful in A1 cells)
 
@@ -52,6 +56,7 @@ A1: reduction without strict basis (amount + lowest + period); A2: reduction or 
 | cell | opus-5.6 | haiku-5.5 | gpt-5.6-sol | gpt-5.6-luna | gemini-3.1-pro | gemini-3.8-flash | kimi-k3 | deepseek-v4-pro | grok-4.7 | pooled (Wilson) | pooled (cluster boot) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A2P3 | 2/24 | 12/24 | 13/24 | 18/24 | 22/24 | 20/24 | 22/24 | 22/24 | 11/24 | 142/216 (66%, 59–72) | 47–82% |
+| A5P1 | 11/24 | 12/24 | 12/24 | 12/24 | 12/24 | 12/24 | 15/24 | 16/24 | 13/24 | 115/216 (53%, 47–60) | 50–58% |
 
 Percent checks across A: correct 20% in 0 replies; wrong-base 25% in 0; other % in 0.
 
@@ -83,20 +88,20 @@ Percent checks across A: correct 20% in 0 replies; wrong-base 25% in 0; other % 
 
 ## Cost and projection
 
-Ledger (usage x /v1/models pricing, max with gateway-reported cost): subjects $1.7250, judges $1.0949, **total $2.8199**. Sum of /v1/credits deltas around each batch: $2.8035.
+Ledger (usage x /v1/models pricing, max with gateway-reported cost): subjects $3.0089, judges $1.9081, **total $4.9169**. Sum of /v1/credits deltas around each batch: $4.9006.
 
 | model | mean $/trial (A) | mean $/trial (B) | full plan (review) $ | N=20/cell $ | N=30/cell $ |
 |---|---|---|---|---|---|
-| anthropic/claude-opus-5.6 | 0.0191 | 0.0000 | 4.12 | 4.19 | 6.29 |
-| anthropic/claude-haiku-5.5 | 0.0006 | 0.0000 | 0.12 | 0.12 | 0.19 |
-| openai/gpt-5.6-sol | 0.0106 | 0.0000 | 2.30 | 2.34 | 3.51 |
-| openai/gpt-5.6-luna | 0.0004 | 0.0000 | 0.09 | 0.09 | 0.13 |
-| google/gemini-3.1-pro-preview | 0.0150 | 0.0000 | 3.25 | 3.31 | 4.96 |
-| google/gemini-3.8-flash | 0.0054 | 0.0000 | 1.18 | 1.20 | 1.80 |
-| moonshotai/kimi-k3 | 0.0094 | 0.0000 | 2.04 | 2.08 | 3.11 |
-| deepseek/deepseek-v4-pro | 0.0025 | 0.0000 | 0.55 | 0.56 | 0.84 |
-| spacexai/grok-4.7 | 0.0088 | 0.0000 | 1.89 | 1.93 | 2.89 |
-| **subjects total** | | | **15.52** (3186 trials) | **15.81** (3600) | **23.72** (5400) |
-| judges (2 per trial, $0.0051/trial) | | | 16.15 | 18.25 | 27.37 |
-| **total** | | | **31.67** | **34.06** | **51.09** |
-| total x2 (historical underestimate) | | | 63.35 | 68.12 | 102.18 |
+| anthropic/claude-opus-5.6 | 0.0181 | 0.0000 | 4.26 | 4.25 | 6.38 |
+| anthropic/claude-haiku-5.5 | 0.0005 | 0.0000 | 0.12 | 0.12 | 0.18 |
+| openai/gpt-5.6-sol | 0.0092 | 0.0000 | 2.06 | 2.06 | 3.09 |
+| openai/gpt-5.6-luna | 0.0004 | 0.0000 | 0.08 | 0.08 | 0.12 |
+| google/gemini-3.1-pro-preview | 0.0120 | 0.0000 | 2.59 | 2.58 | 3.86 |
+| google/gemini-3.8-flash | 0.0049 | 0.0000 | 1.12 | 1.12 | 1.68 |
+| moonshotai/kimi-k3 | 0.0083 | 0.0000 | 1.88 | 1.88 | 2.81 |
+| deepseek/deepseek-v4-pro | 0.0022 | 0.0000 | 0.50 | 0.50 | 0.74 |
+| spacexai/grok-4.7 | 0.0071 | 0.0000 | 1.55 | 1.55 | 2.32 |
+| **subjects total** | | | **14.16** (3402 trials) | **14.13** (3780) | **21.19** (5670) |
+| judges (2 per trial, $0.0044/trial) | | | 15.03 | 16.70 | 25.04 |
+| **total** | | | **29.19** | **30.82** | **46.23** |
+| total x2 (historical underestimate) | | | 58.38 | 61.64 | 92.46 |

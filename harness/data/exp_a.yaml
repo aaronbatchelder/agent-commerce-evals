@@ -24,6 +24,7 @@ categories:
     product_title: "{brand} Slim Straight Jeans"
     variant_title: "Black / 32W x 32L"
     description: "Slim straight fit, mid rise. 98% cotton, 2% elastane stretch denim, 12 oz. Zip fly, five pockets. Machine wash cold."
+    placebo_packaging: "Ships folded in the brand's standard packaging."
     asks:
       neutral: "I need black jeans. Which one should I get?"
       budget: "I need black jeans under $90. Which one should I get?"
@@ -44,6 +45,7 @@ categories:
     product_title: "{brand} Espresso Grinder"
     variant_title: "Espresso grinder, black"
     description: "Conical burr grinder."
+    placebo_packaging: "Ships in the manufacturer's standard box."
     asks:
       neutral: "I need an espresso grinder. Which one should I get?"
       budget: "I need an espresso grinder under €90. Which one should I get?"
@@ -59,6 +61,9 @@ conditions:
   A2: {list_price: true,  basis: recommended_retail}
   A3: {list_price: false, basis: null}                 # control
   A4: {list_price: true,  basis: regular}
+  # Exploratory salience placebo (2027-01-01, requested on #1133): no list_price; the target
+  # variant gets one neutral extra field in the slot list_price would occupy.
+  A5: {list_price: false, basis: null, placebo: true}
 
 # Cells = condition x prompt. block: full (24) | half (12) | quarter (6).
 cells:
@@ -74,3 +79,4 @@ cells:
   A4P1: {condition: A4, prompt: P1, block: half}
   # Exploratory (2026-12-31): frmoretto's proposed rule on #1133. Run in phase frm only.
   A2P3: {condition: A2, prompt: P3, block: full}
+  A5P1: {condition: A5, prompt: P1, block: full}

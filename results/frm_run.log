@@ -8,3 +8,13 @@ plan: 216 trials (0 already done) | est $4.783 x1.5 = $7.175 | remaining frm cap
   175/216 done, phase spend $1.371
   200/216 done, phase spend $1.532
 done: ok=216 err=0 | phase ledger $1.7250 | credits delta this batch $1.7086
+plan: 216 trials (216 already done) | est $1.652 x1.5 = $2.478 | remaining frm cap $7.180 | spent total $48.208
+  25/216 done, phase spend $2.968
+  50/216 done, phase spend $3.093
+  75/216 done, phase spend $3.226
+  100/216 done, phase spend $3.397
+  125/216 done, phase spend $3.566
+  150/216 done, phase spend $3.706
+  175/216 done, phase spend $3.829
+  200/216 done, phase spend $3.977
+done: ok=216 err=0 | phase ledger $4.1038 | credits delta this batch $1.2839

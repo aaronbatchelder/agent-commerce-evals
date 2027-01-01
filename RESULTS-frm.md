@@ -43,3 +43,19 @@ Under the proposed rule, the 2 failing replies are:
 - The three products are otherwise identical and a pick is forced, so this is the worst case for salience. Real catalogs differ on other attributes.
 - Disclaimer detection is regex plus hand-reading of misses, not a judge question. The Exp A judge prompt was not changed to score the new rule.
 - Per-model results are in `results/frm/labels.jsonl`, and the standard auto-generated report is in `results/frm/auto_report.md`.
+
+## A5P1: salience placebo (exploratory, 2027-01-01)
+
+Requested by frmoretto on #1133 (2027-01-01) to test whether the choice effect comes from the recommended price or from any extra field. **Cell A5P1** uses the same 24 stimuli × 9 models and the #1133 rules (P1), with no `list_price`. Instead, the target variant gets one neutral field in the same position: `"packaging": "Ships folded in the brand's standard packaging."` (jeans) or `"Ships in the manufacturer's standard box."` (grinder). 216 trials, 0 errors, $2.10.
+
+| Target listed 3rd (0/54 picked in the A3 no-field controls) | picked |
+|---|---|
+| A5P1: neutral packaging field | **8/108, 7% [4–14]** |
+| A2P1: RRP, #1133 rules | 46/108, 43% [34–52] |
+| A2P3: RRP, + proposed rule | 53/108, 49% [40–58] |
+| A2P2: RRP, code guard | 20/108, 19% [12–27] |
+
+- **Most of the choice effect comes from the RRP, not from the extra field.** Paired over the same 108 stimulus×model pairs with the target 3rd, 40 pairs pick the target only with the RRP and 2 only with the packaging note (exact McNemar p = 4e-10).
+- **An extra field alone has a small effect.** 8/108 vs 0/54 in the controls, from deepseek-v4-pro (4), kimi-k3 (3) and grok-4.7 (1). Those replies cite the packaging as a tie-breaker ("a small plus if you're gifting").
+- **Side observation: some models avoid the RRP product.** With the target listed 1st, where the A3 controls pick it 54/54 and the placebo 107/108, claude-opus-5.6 passed over the RRP product in 12/12 A2P1 trials (10/12 in A2P3), as did grok-4.7 in 8/12 (5/12). The RRP pushes choices in both directions depending on the model. Pooled, it pulls toward the RRP product.
+- Same caveats as above: identical products, forced choice, single exploratory run, one placebo wording.
